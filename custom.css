@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #172033;
+}
+
+.about-photo img {
+    width: 100%;
+    max-width: 600px;
+}
+
+.about-content {
+    background-color: #0047ba;
+    color: white;
+}
+
+.content-card,
+.video-card {
+    margin: 16px 0;
+    padding: 16px;
+    background-color: white;
+    color: #172033;
+}
+
+.video-card iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}

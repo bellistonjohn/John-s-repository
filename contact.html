@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Meet the Belliston family." />
+    <title>The Belliston Family</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link href="css/styles.css" rel="stylesheet" />
+    <style>
+        :root { --plum:#26364a; --berry:#52677e; --peach:#e8edf2; --gold:#dce4ec; --mint:#e8edf2; --paper:#f5f7f9; }
+        body { margin:0; color:#26364a; background:var(--paper); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+        .navbar { background:#26364a!important; }
+        .family-hero { padding:4rem 1.25rem; text-align:center; color:white; background:#34495e; }
+        .family-hero h1 { margin:.4rem 0; font-size:clamp(2.5rem,7vw,5rem); line-height:1; letter-spacing:-.04em; }
+        .eyebrow { font-size:.8rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; }
+        .hero-sub { max-width:38rem; margin:1rem auto 0; font-size:1.12rem; color:#e3e9ef; }
+        .family-wrap { width:min(1050px,92%); margin:auto; }
+        .photo-card { display:grid; grid-template-columns:1fr 1fr; gap:2rem; align-items:center; margin:2rem auto 3.5rem; padding:1.2rem; background:white; border:1px solid #dce2e8; border-radius:8px; }
+        .photo-placeholder { min-height:260px; display:grid; place-items:center; text-align:center; border:3px dashed #d5b4c3; border-radius:17px; color:#795d77; background:linear-gradient(135deg,#fff0e7,#f9e9f1); }
+        .family-photo { display:block; width:100%; height:300px; object-fit:cover; border-radius:6px; }
+        .photo-placeholder span { font-size:3rem; display:block; }
+        .photo-note h2 { font-size:1.7rem; margin:.2rem 0 .6rem; }
+        .photo-note p { line-height:1.7; margin:0; }
+        .section-title { text-align:center; margin:0 0 .5rem; font-size:clamp(1.8rem,4vw,2.5rem); }
+        .section-intro { text-align:center; margin:0 auto 1.7rem; max-width:38rem; color:#596779; }
+        .family-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
+        .person { min-height:160px; padding:1.25rem; border-radius:8px; background:white; border:1px solid #dce2e8; }
+        .person:hover { border-color:#aebdca; }
+        .person .emoji { font-size:1.8rem; }
+        .person h3 { margin:.45rem 0 .2rem; font-size:1.18rem; }
+        .person p { margin:0; color:#596779; font-size:.94rem; }
+        .mom, .dad, .sister, .brother { background:white; }
+        .cheer { margin:3rem auto; padding:2rem; text-align:center; border-radius:8px; color:white; background:#34495e; }
+        .cheer h2 { margin:0 0 .5rem; } .cheer p { min-height:1.8em; margin:.5rem 0 1rem; color:#f7eaf0; }
+        .cheer button { border:0; border-radius:4px; padding:.8rem 1.2rem; color:#26364a; background:#e3e9ef; font-weight:700; cursor:pointer; }
+        .cheer button:hover { background:var(--peach); } .cheer button:focus-visible { outline:3px solid white; outline-offset:3px; }
+        .pixel-game { margin:3rem auto 4rem; padding:1.4rem; border:1px solid #dce2e8; border-radius:8px; background:#fff; color:#26364a; }
+        .pixel-game h2 { margin:.2rem 0 .4rem; font-size:1.8rem; }
+        .pixel-game p { color:#596779; }
+        .game-help { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.6rem; margin-bottom:1rem; }
+        .game-help p { margin:0; }
+        .game-start { border:1px solid #26364a; border-radius:4px; padding:.5rem .8rem; background:#26364a; color:white; font-weight:700; cursor:pointer; }
+        .game-screen { overflow:hidden; border:4px solid #fff0b5; border-radius:8px; background:#211b35; }
+        #houseGame { display:block; width:100%; height:auto; image-rendering:pixelated; image-rendering:crisp-edges; }
+        .game-caption { margin:.65rem 0 0!important; font-size:.9rem; }
+        footer { padding:1.5rem; text-align:center; color:#fff; background:#26364a; }
+        @media(max-width:760px) { .family-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .photo-card { grid-template-columns:1fr; margin-top:-1rem; } }
+        @media(max-width:420px) { .family-grid { grid-template-columns:1fr; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">John's Website</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="siteNav"><ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">Resume</a></li>
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">AI Page</a></li>
+            </ul></div>
+        </div>
+    </nav>
+    <header class="family-hero">
+        <div class="eyebrow">Family</div>
+        <h1>The Belliston Family</h1>
+        <p class="hero-sub">Meet the people who make up the Belliston family.</p>
+    </header>
+    <main class="family-wrap">
+        <section class="photo-card" aria-label="Family photo and introduction">
+            <img class="family-photo" src="assets/Family%20Picture.JPG" alt="The Belliston family together" />
+            <div class="photo-note"><div class="eyebrow" style="color:var(--berry)">About us</div><h2>A close-knit family</h2><p>The Belliston family includes two parents, five siblings, and Matt, who is part of the family too.</p></div>
+        </section>
+        <section aria-labelledby="crew-title">
+            <h2 class="section-title" id="crew-title">Meet the family</h2>
+            <p class="section-intro">Get to know each member of the family.</p>
+            <div class="family-grid">
+                <article class="person mom"><div class="emoji" aria-hidden="true">🌷</div><h3>Ameri</h3><p>Mom · the heart of the family</p></article>
+                <article class="person dad"><div class="emoji" aria-hidden="true">🧭</div><h3>Greg</h3><p>Dad · steady, supportive, and cool</p></article>
+                <article class="person sister"><div class="emoji" aria-hidden="true">✨</div><h3>Miriam</h3><p>Big sister · leading the way</p></article>
+                <article class="person dad"><h3>Matt</h3><p>Miriam’s husband · coolest brother-in-law</p></article>
+                <article class="person dad"><div class="emoji" aria-hidden="true">🌟</div><h3>John</h3><p>The coolest brother who's ever existed on the face of the planet - all his sibligs love him. Honestly, they're lucky to have a brother like him.</p></article>
+                <article class="person sister"><div class="emoji" aria-hidden="true">🌻</div><h3>Rachel</h3><p>Little sister · bright energy</p></article>
+                <article class="person brother"><div class="emoji" aria-hidden="true">🚀</div><h3>Ben</h3><p>Little brother · always in motion</p></article>
+                <article class="person brother"><div class="emoji" aria-hidden="true">🎸</div><h3>Joseph</h3><p>Little brother · brings the fun</p></article>
+                <article class="person brother"><div class="emoji" aria-hidden="true">⚡</div><h3>Tim</h3><p>Little brother · full of spark</p></article>
+            </div>
+        </section>
+        <section class="cheer" aria-live="polite">
+            <h2>Family fact</h2>
+            <p id="familyFact">Nine people. One very solid team.</p>
+            <button type="button" id="factButton">Show another family fact</button>
+        </section>
+        <section class="pixel-game" aria-labelledby="game-title">
+            <div class="game-help"><div><h2 id="game-title">Belliston House: Home Is Where the Game Is</h2><p>Explore the house while everyone gets on with their day.</p></div><button class="game-start" id="gameFocus" type="button">Start / focus game</button></div>
+            <div class="game-screen"><canvas id="houseGame" width="640" height="360" tabindex="0" aria-label="Pixel art game inside the Belliston house. Use the arrow keys to move John around and see your family doing everyday activities."></canvas></div>
+            <p class="game-caption">Use arrow keys to move John in his white shirt. Click the game or Start / focus game first. Find your family around the house!</p>
+        </section>
+    </main>
+    <footer>The Belliston Family</footer>
+    <script>
+        const cheers = [
+            'Nine people. One very solid team.',
+            'The best plans usually include everybody.',
+            'More siblings means more stories to tell.',
+            'Home is wherever this crew is together.',
+            'The Belliston family: excellent at having each other’s backs.'
+        ];
+        let cheerIndex = 0;
+        document.getElementById('factButton').addEventListener('click', () => {
+            cheerIndex = (cheerIndex + 1) % cheers.length;
+            document.getElementById('familyFact').textContent = cheers[cheerIndex];
+        });
+        // Hand-drawn canvas scene keeps the little game self-contained on this page.
+        const canvas = document.getElementById('houseGame');
+        const ctx = canvas.getContext('2d');
+        ctx.imageSmoothingEnabled = false;
+        const john = {name:'John',x:520,y:265,color:'#f6f2e7',hair:'#79563d',skin:'#efc29b',speed:2.3,player:true};
+        const family = [
+            {name:'Matt',x:110,y:115,color:'#92c6d8',hair:'#594338',skin:'#edbd99',task:'Reading',zone:[38,45,250,145],t:0},
+            {name:'Ben',x:195,y:115,color:'#d5b187',hair:'#583c2d',skin:'#edc19f',task:'Homework',zone:[38,185,240,320],t:1},
+            {name:'Ameri',x:118,y:255,color:'#493653',hair:'#78503e',skin:'#f0c7a7',task:'Doing dishes',zone:[38,45,250,145],t:2},
+            {name:'Greg',x:415,y:115,color:'#557d93',hair:'#8a7865',skin:'#e8ba98',task:'Cleaning',zone:[350,45,600,145],t:3},
+            {name:'Miriam',x:82,y:272,color:'#98705d',hair:'#684530',skin:'#edc4a7',task:'Homework',zone:[38,185,240,320],t:4},
+            {name:'Tim',x:200,y:270,color:'#9ec8e0',hair:'#79563d',skin:'#f0c39f',task:'Playing soccer',zone:[350,185,600,320],t:5},
+            {name:'Joseph',x:425,y:270,color:'#d7c8ad',hair:'#674a36',skin:'#efc29f',task:'Having a snack',zone:[350,185,600,320],t:6},
+            {name:'Rachel',x:540,y:100,color:'#233b56',hair:'#543c32',skin:'#f0c8a8',task:'Tidying up',zone:[350,45,600,145],t:7}
+        ];
+        const keys = new Set();
+        const clamp = (n,min,max) => Math.max(min,Math.min(max,n));
+        function rect(x,y,w,h,color){ctx.fillStyle=color;ctx.fillRect(Math.round(x),Math.round(y),w,h);}
+        function label(s,x,y,color='#fff8e8',size=9){ctx.fillStyle=color;ctx.font=`bold ${size}px monospace`;ctx.textAlign='center';ctx.fillText(s,Math.round(x),Math.round(y));}
+        function drawHouse(){
+            rect(0,0,640,360,'#352747'); rect(8,8,624,344,'#f5dbb2');
+            rect(12,28,300,150,'#cfb99d'); rect(316,28,312,150,'#d9b7a8'); rect(12,184,300,164,'#b8d5b8'); rect(316,184,312,164,'#b8d4db');
+            rect(12,20,616,8,'#fff0d0'); rect(308,28,8,320,'#fff0d0'); rect(12,178,616,8,'#fff0d0');
+            label('KITCHEN',68,43,'#493653'); label('LIVING ROOM',467,43,'#493653'); label('STUDY',69,199,'#493653'); label('BACKYARD',467,199,'#493653');
+            // Chunky furniture: kitchen counter and sink, sofa and table, homework desk, garden goal.
+            rect(30,58,70,18,'#8d665d'); rect(36,63,23,9,'#a9d9df'); rect(65,62,27,12,'#f3eee2'); rect(236,53,48,25,'#e5ede0');
+            rect(365,63,95,28,'#88618a'); rect(372,56,82,17,'#9e78a0'); rect(385,103,74,13,'#986f56'); rect(540,56,13,38,'#d0a548');
+            rect(34,226,93,14,'#896248'); rect(42,216,18,10,'#d98768'); rect(63,213,18,13,'#f1ce69'); rect(84,218,31,8,'#f4eee4');
+            rect(535,226,48,4,'#fff9e9'); rect(535,226,4,38,'#fff9e9'); rect(579,226,4,38,'#fff9e9'); rect(560,278,10,10,'#fff'); rect(564,280,3,3,'#333');
+            rect(257,117,29,18,'#866b55'); rect(261,108,21,9,'#f5f0dc'); rect(269,111,5,4,'#4b82a0'); rect(375,125,24,8,'#f3e6cd'); rect(382,117,10,8,'#78a576');
+            rect(43,286,44,8,'#8c6653'); rect(49,294,5,20,'#8c6653'); rect(76,294,5,20,'#8c6653');
+        }
+        function drawPerson(p,now){
+            const bob=p.player?(keys.size?Math.round(Math.sin(now/65)*2):0):Math.round(Math.sin(now/220+p.t)*1.5);
+            const x=Math.round(p.x),y=Math.round(p.y+bob);
+            rect(x-8,y+13,17,4,'#675b59'); rect(x-6,y+8,5,8,'#423b4b'); rect(x+2,y+8,5,8,'#423b4b');
+            rect(x-8,y-1,17,11,p.color); rect(x-11,y+1,4,9,p.color); rect(x+7,y+1,4,9,p.color);
+            rect(x-6,y-13,13,12,p.skin); rect(x-7,y-16,15,5,p.hair); rect(x-8,y-13,3,6,p.hair);
+            rect(x-3,y-9,2,2,'#392b2b'); rect(x+3,y-9,2,2,'#392b2b'); rect(x-2,y-5,5,1,'#a85d58');
+            label(p.name,x,y-21,p.player?'#fff2a8':'#fff',9);
+            if(!p.player&&Math.floor(now/2500)%family.length===p.t)label(p.task,x,y-31,'#fff4bd',7);
+        }
+        function gameLoop(now){
+            drawHouse();
+            family.forEach(p=>{p.x=clamp(p.x+Math.sin(now/950+p.t*2)*.34,p.zone[0]+12,p.zone[2]-12);p.y=clamp(p.y+Math.cos(now/1100+p.t)*.22,p.zone[1]+18,p.zone[3]-14);drawPerson(p,now);});
+            let dx=0,dy=0;if(keys.has('ArrowLeft'))dx--;if(keys.has('ArrowRight'))dx++;if(keys.has('ArrowUp'))dy--;if(keys.has('ArrowDown'))dy++;
+            if(dx||dy){const scale=(dx&&dy)?0.707:1;john.x=clamp(john.x+dx*john.speed*scale,25,615);john.y=clamp(john.y+dy*john.speed*scale,52,330);}
+            drawPerson(john,now);requestAnimationFrame(gameLoop);
+        }
+        canvas.addEventListener('keydown',event=>{if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key)){event.preventDefault();keys.add(event.key);}});
+        canvas.addEventListener('keyup',event=>keys.delete(event.key)); canvas.addEventListener('blur',()=>keys.clear());
+        canvas.addEventListener('pointerdown',()=>canvas.focus());
+        document.getElementById('gameFocus').addEventListener('click',()=>canvas.focus());
+        requestAnimationFrame(gameLoop);
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
